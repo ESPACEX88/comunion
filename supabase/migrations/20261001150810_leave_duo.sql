@@ -1,7 +1,3 @@
--- Salir del dúo: solo membresía. Auth y profiles no se tocan.
--- Si no queda nadie, se disuelve el dúo (planes en cascade).
--- Si queda la otra persona, sigue con el código y puede volver a invitar.
-
 create or replace function public.leave_duo()
 returns void
 language plpgsql
