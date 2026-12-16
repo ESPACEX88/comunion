@@ -1,5 +1,4 @@
 -- Amigos: red más amplia que el dúo (el dúo sigue siendo la pareja de plan).
--- Aplicada en el proyecto Comunion zpjrfxbrfdapoufdvrqr.
 
 create table if not exists public.friend_invites (
   id uuid primary key default gen_random_uuid(),
