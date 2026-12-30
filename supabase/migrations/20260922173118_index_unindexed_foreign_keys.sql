@@ -1,0 +1,10 @@
+CREATE INDEX IF NOT EXISTS check_ins_duo_id_idx ON public.check_ins (duo_id);
+CREATE INDEX IF NOT EXISTS duos_created_by_idx ON public.duos (created_by);
+CREATE INDEX IF NOT EXISTS heart_verses_author_id_idx ON public.heart_verses (author_id);
+CREATE INDEX IF NOT EXISTS heart_verses_duo_id_idx ON public.heart_verses (duo_id);
+CREATE INDEX IF NOT EXISTS personal_completions_user_id_idx ON public.personal_completions (user_id);
+CREATE INDEX IF NOT EXISTS plan_answers_user_id_idx ON public.plan_answers (user_id);
+CREATE INDEX IF NOT EXISTS plan_completions_user_id_idx ON public.plan_completions (user_id);
+CREATE INDEX IF NOT EXISTS plans_duo_id_idx ON public.plans (duo_id);
+CREATE INDEX IF NOT EXISTS prayers_author_id_idx ON public.prayers (author_id);
+CREATE INDEX IF NOT EXISTS prayers_duo_id_idx ON public.prayers (duo_id);
